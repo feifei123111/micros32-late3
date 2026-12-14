@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: swapped in a sharper either/or for the trapped bag.
 LINE = (
-    "Sorry — the train doors closed on my bag and I had to choose "
-    "between being late and arriving as half a commuter."
+    "Sorry — the train doors shut on my bag, and it was be late "
+    "or arrive as half a commuter."
 )
 
 
